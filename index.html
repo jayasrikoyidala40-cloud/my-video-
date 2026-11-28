@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><head><title> My Video Talk</title>
+meta name="viewport" content="width=device-width, initial-social=1">
+<style>body{font-family:Arial;text-align: centre:#111;colour:white}video{width:90%;border-radius:15px; background:#000}button{padding:12px 20px;background;#ff4081;color;white;border:none;border-radius:10px}</style>
+</head><body>
+<h1>My Video Talk</h1>
+<video id="v" autoplay muted playsinline></video><br><br>
+<button onclick="start()">Start My Camera</button>
+<script>async function start(){let s=await navigator.media Devices.getUserMedia({video:true,audio:true});document.getElementById('v').src0bject=s;}</script>
+</body></html>
